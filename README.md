@@ -16,7 +16,7 @@ imported entities are represented as synonyms that point to the respective table
 views in the database schema of the application that provides the data ("provider").
 Acess to the producer is read-only.
 
-Visit [CAP-level Data Federation](https://pages.github.tools.sap/cap/docs/guides/integration/data-federation#cap-level-data-federation)
+Visit [CAP-level Data Federation](https://cap.cloud.sap/docs/guides/integration/data-federation)
 to learn about the basics.
 
 
@@ -52,13 +52,13 @@ npm install git+https://github.com/cap-js/cds-federation-synonyms.git
 
 Define an API package with a data service annotated with `@data.product: 'via-synonym'` and export it.
 For more information on API packages, see
-[CAP-level Data Federation](https://pages.github.tools.sap/cap/docs/guides/integration/data-federation#cap-level-data-federation).
+[CAP-level Data Federation](https://cap.clou.sap/docs/guides/integration/data-federation).
 
 ### Consumer
 
 Import the API package, define consumption views on top of the imported entities and use them
 in your app's CDS model, as described in
-[CAP-level Data Federation](https://pages.github.tools.sap/cap/docs/guides/integration/data-federation#cap-level-data-federation).
+[CAP-level Data Federation](https://cap.cloud.sap/docs/guides/integration/data-federation).
 
 On HANA, the entities in the imported data service are represented by synonyms that can either point to
 local mock tables (synonyms are "unconnected"), or to the respective tables/views in the provider app (synonyms are "connected").
