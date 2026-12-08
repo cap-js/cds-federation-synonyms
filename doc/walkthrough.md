@@ -5,7 +5,7 @@ based on the CAP sample apps [xflights](https://github.com/capire/xflights) as p
 and [xtravels](https://github.com/capire/xtravels) as consumer.
 
 You should be familiar with the content in the
-[CAP-level Data Federation](https://pages.github.tools.sap/cap/docs/guides/integration/data-federation)
+[CAP-level Data Federation](https://cap.cloud.sap/docs/guides/integration/data-federation)
 guide, as we build upon that foundation here.
 
 This example uses SAP BTP with Cloud Foundry.
